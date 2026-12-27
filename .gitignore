@@ -1,0 +1,5 @@
+proyectos/*/build/
+*.sqlite
+hs_err_pid*.log
+*~
+.LCK*
